@@ -9,4 +9,4 @@
 ### 工程项目
 
 - [AI Helper](https://github.com/EthanLiamOliverFelix/AI-Helper)　将 AI 学习路线、本地 PyTorch 练习和移动端自测结合起来。
-- [ACM Helper](https://github.com/EthanLiamOliverFelix/ACM-Helper)　在同一工作台组织算法训练、运行多组测试并使用断点调试。
+- [ACM Helper](https://github.com/EthanLiamOliverFelix/ACM-Helper)　在同一工作台组织算法训练、运行多组测试并使用断点调试，内置题目筛选、题单制作智能体，还有可随时读取上下文的AI导师对话框，只需要导入模型API key即可一键启用。
