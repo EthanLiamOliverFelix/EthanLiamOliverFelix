@@ -1,5 +1,6 @@
 # Silas Li
 
+计专学生，ACM在役选手（目前主要转向算法科研），研究方向：具身智能，具身评测。
 
 ### 研究记录
 
@@ -8,5 +9,5 @@
 
 ### 工程项目
 
-- [AI Helper](https://github.com/EthanLiamOliverFelix/AI-Helper)　为建立AI知识体系，掌握学习路线而搭建的一款智能体工作台，基于ACM Helper改装而成，增加了
-- [ACM Helper](https://github.com/EthanLiamOliverFelix/ACM-Helper)　面向算法竞赛的一体化智能训练工作台，集成多平台题库管理、代码编辑、多语言自动评测、断点调试与训练进度管理。内置题目筛选与个性化题单生成智能体，结合算法技能树规划训练路线，并通过自动感知题面、代码等上下文的 AI 导师提供实时解题辅导，支持自定义大模型 API 接入。
+- [AI Helper](https://github.com/EthanLiamOliverFelix/AI-Helper)　基于ACM Helper二次开发的跨平台AI科研学习工作台，旨在帮助学习者构建系统化的人工智能知识体系。集成知识图谱、学习路线规划、本地Python环境管理与上下文感知AI导师，引入基于断言测试的自动化代码评测机制，支持对张量维度、计算结果及梯度等进行自动校验与错误反馈。
+- [ACM Helper](https://github.com/EthanLiamOliverFelix/ACM-Helper)　面向算法竞赛的一体化智能训练工作台，集成多平台题库管理、代码编辑、多语言自动评测、断点调试与训练进度管理。内置题目筛选与个性化题单生成智能体，结合算法技能树规划训练路线，并通过自动感知题面、代码等上下文的AI导师提供实时解题辅导，支持自定义大模型API接入。
