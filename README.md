@@ -4,7 +4,7 @@
 
 ### 研究记录
 
-- **[基于pi0.5的测评复现](https://github.com/EthanLiamOliverFelix/pi05-failure-analysis)**  基于pi0.5，使用经典具身测评框架研究模型，目前主要以复现为主，也提出了很多或许有用的方向和问题，后续围绕这些问题，会不定时更新实验进度。
+- **[具身智能评测与研究记录](https://github.com/EthanLiamOliverFelix/pi05-failure-analysis)** 以具身智能模型的复现与评测为起点，记录实验设计、失效分析及由实验现象引发的研究思考。目前已完成 π0.5 在 LIBERO-Spatial 上的 5,000 回合评测，后续将围绕执行稳定性、动态纠偏与跨任务影响等问题持续开展实验，更新阶段性研究进展。
 - **[机器人操作评测图谱](https://ethanliamoliverfelix.github.io/vla-eval-map/)**　从26个维度整理76项研究。可以筛选过程安全、不可逆性等维度并查阅判定依据。[看看仓库](https://github.com/EthanLiamOliverFelix/vla-eval-map)
 
 ### 工程项目
